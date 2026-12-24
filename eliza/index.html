@@ -1,7 +1,7 @@
 <!doctype html><html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Элайза · помощница Софьи · Бета</title>
-<link rel="stylesheet" href="styles.css?v=28"><script type="module" src="chat.js?v=25"></script><script defer src="stage.js?v=28"></script>
+<link rel="stylesheet" href="styles.css?v=28"><script type="module" src="chat.js?v=31"></script><script defer src="stage.js?v=31"></script>
 </head><body><main>
 <header><div class="brand">✦ <span>Элайза</span></div><div class="badge">Открытая бета</div></header>
 <section class="layout" id="scene" data-phase="intro">
@@ -9,10 +9,10 @@
 <div class="visual" id="stage-model" data-gaze="front"><img id="avatar-poster" src="waist.webp" alt="Аватар Элайзы"><div class="glow"></div></div>
 <div class="hero-copy"><div class="eyebrow">ПОРТФОЛИО СОФЬИ ДЕМЧЕНКО</div><h1>Элайза</h1>
 <p id="intro-copy">Здравствуйте! Я Элайза, виртуальная помощница Софьи. Могу познакомить вас с её проектами или помочь передать ей предложение. С чего начнём?</p>
-<div class="actions" id="welcome-controls"><button class="primary" id="speak-intro" type="button">Послушать приветствие</button><button class="quiet" id="skip-intro" type="button">К диалогу</button></div>
+<div class="actions" id="welcome-controls"><button class="primary" id="skip-intro" type="button">К диалогу</button></div>
 <div class="tagline" id="gaze-status" hidden><span></span><b>Готова помочь</b></div></div></aside>
 <section class="card chat" id="chat-panel" inert aria-hidden="true">
-<div class="chat-top"><div><h2>Диалог</h2><p>Элайза · виртуальная помощница</p></div><button id="speech-toggle" class="quiet" type="button" aria-pressed="false">Озвучивать ответы</button></div>
+<div class="chat-top"><div><h2>Диалог</h2><p>Элайза · виртуальная помощница</p></div></div>
 <div class="messages" id="messages" role="log" aria-label="Диалог" aria-live="polite"></div>
 <nav id="prompts" aria-label="Быстрые вопросы">
 <button type="button" data-ask="что умеет Софья">О разработчике</button><button type="button" data-ask="покажи портфолио">О проектах</button>
