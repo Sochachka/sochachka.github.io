@@ -1,2 +1,5 @@
-# sochachka.github.io
-Published portfolio website of Sofya Demchenko
+# Софья Демченко | Портфолио
+
+[Открыть сайт](https://sochachka.github.io/)
+
+Публичная сборка сайта-портфолио. Учебные и личные проекты по анализу данных, QA, ML и разработке.

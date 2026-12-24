@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#161022"><title>Конкурирующие брони · QA-демо</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="reservation-qa.css?v=11"><script defer src="reservation-qa.js?v=11"></script></head>
+<body><header><nav class="wrap"><a class="wordmark" href="../#project=reservation-api-qa"><img src="../media/sofiya-portrait.webp" alt="" width="34" height="34"> К проекту</a><a href="https://github.com/Sochachka/reservation-api-qa/blob/main/test_api.py#L72-L81" target="_blank" rel="noopener noreferrer">Автотест на GitHub</a></nav></header>
+<main class="wrap qa">
+<div class="qa-head"><p class="eyebrow">Интерактивный кейс · REST API</p><h1>Две брони<br>Один склад</h1><p class="intro">Два клиента бронируют один товар. Измени остаток или порядок обработки и сравни ответы с ожиданиями.</p><p class="qa-note">Это симуляция в браузере: HTTP-запросы не отправляются, реальный API и Python-тесты здесь не запускаются.</p></div>
+<section class="stand" aria-labelledby="stand-title">
+<form id="scenario">
+  <h2 id="stand-title">Настройки сценария</h2>
+  <div class="presets" role="group" aria-label="Готовые сценарии">
+    <button class="action" type="button" data-preset="race" aria-pressed="true">Остатка на двоих не хватит</button>
+    <button class="action" type="button" data-preset="both" aria-pressed="false">Оба получат бронь</button>
+    <button class="action" type="button" data-preset="none" aria-pressed="false">Никто не получит бронь</button>
+  </div>
+  <div class="params">
+    <label>Начальный остаток<input id="start" type="number" inputmode="numeric" min="0" max="30" step="1" value="5" required></label>
+    <label>Запрос A, шт.<input id="qty-a" type="number" inputmode="numeric" min="1" max="30" step="1" value="4" required></label>
+    <label>Запрос B, шт.<input id="qty-b" type="number" inputmode="numeric" min="1" max="30" step="1" value="4" required></label>
+    <label>Первый запрос<select id="order"><option value="a">A, затем B</option><option value="b">B, затем A</option></select></label>
+  </div>
+  <p class="qa-note expectation" id="expectation"></p>
+  <div class="actions qa-actions"><button class="action primary" id="run" type="submit">Запустить сценарий</button><button class="action secondary" id="reset" type="button">Сбросить</button></div>
+</form>
+</section>
+<section class="stand result" aria-labelledby="out-title">
+ <div class="inventory"><div><p class="eyebrow">Остаток на складе</p><h2 id="out-title"><span id="stock">5</span> <small>шт.</small></h2></div><div class="meter" aria-hidden="true"><div id="fill"></div></div></div>
+ <div class="requests">
+  <article><h3>Запрос A</h3><p class="qa-response" id="out-a">Ожидает запуска</p></article>
+  <article><h3>Запрос B</h3><p class="qa-response" id="out-b">Ожидает запуска</p></article>
+ </div>
+ <p class="qa-verdict" id="verdict" role="status">Запусти сценарий, чтобы проверить статусы и остаток.</p>
+ <div id="trace" hidden><h3>Журнал обработки</h3><ol id="steps"></ol></div>
+</section>
+<section class="qa-explain"><h2>Что проверяет настоящий тест</h2><p>В кейсе API-07 на складе 5 единиц, а каждый клиент запрашивает 4. Один запрос должен получить <code>201 Created</code>, другой — <code>409 Conflict</code>. Тест не требует, чтобы первой обработалась конкретная заявка, но отдельно проверяет, что после обоих запросов осталась ровно 1 единица.</p></section>
+</main><footer class="wrap"><p>Софья Демченко · Портфолио</p><a href="../#portfolio">Все проекты</a></footer>
+</body></html>

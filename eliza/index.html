@@ -1,0 +1,45 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Элайза · помощница Софьи · Бета</title>
+<link rel="stylesheet" href="styles.css?v=27"><script type="module" src="chat.js?v=25"></script><script defer src="stage.js?v=27"></script>
+</head><body><main>
+<header><div class="brand">✦ <span>Элайза</span></div><div class="badge">Открытая бета</div></header>
+<section class="layout" id="scene" data-phase="intro">
+<aside class="hero" aria-label="Элайза">
+<div class="visual" id="stage-model" data-gaze="front"><img id="avatar-poster" src="waist.webp" alt="Аватар Элайзы"><div class="glow"></div></div>
+<div class="hero-copy"><div class="eyebrow">ПОРТФОЛИО СОФЬИ ДЕМЧЕНКО</div><h1>Элайза</h1>
+<p id="intro-copy">Здравствуйте! Я Элайза, виртуальная помощница Софьи. Могу познакомить вас с её проектами или помочь передать ей предложение. С чего начнём?</p>
+<div class="actions" id="welcome-controls"><button class="primary" id="speak-intro" type="button">Послушать приветствие</button><button class="quiet" id="skip-intro" type="button">К диалогу</button></div>
+<div class="tagline" id="gaze-status" hidden><span></span><b>Готова помочь</b></div></div></aside>
+<section class="card chat" id="chat-panel" inert aria-hidden="true">
+<div class="chat-top"><div><h2>Диалог</h2><p>Элайза · виртуальная помощница</p></div><button id="speech-toggle" class="quiet" type="button" aria-pressed="false">Озвучивать ответы</button></div>
+<div class="messages" id="messages" role="log" aria-label="Диалог" aria-live="polite"></div>
+<nav id="prompts" aria-label="Быстрые вопросы">
+<button type="button" data-ask="что умеет Софья">О разработчике</button><button type="button" data-ask="покажи портфолио">О проектах</button>
+<button id="contact-open" type="button">Связаться</button></nav>
+<form id="chat-form"><label class="sr" for="chat-input">Сообщение</label><input id="chat-input" maxlength="500" required placeholder="Спросите про опыт или опишите идею…" autocomplete="off"><button type="button" id="mic" class="quiet" aria-label="Голосовой ввод" title="Голосовой ввод">🎙</button><button type="submit" class="primary" id="send">Спросить</button></form>
+<p id="status" role="status">История чата не сохраняется. Вопрос передаётся на разбор только по вашему согласию.</p></section>
+</section>
+<section class="beta-note" aria-labelledby="beta-title"><strong id="beta-title">Что дальше</strong><p>Сейчас Элайза отвечает на вопросы о проектах и помогает передать сообщение Софье. Дальше хочу улучшить речь, жесты и мимику.</p><a href="../#contacts" target="_top">Написать Софье напрямую</a> <a class="model-report-link" href="model.html" target="_top">Как устроена Элайза</a></section>
+</main>
+<dialog id="contact"><div class="dialog-body"><div class="dialog-head"><h2>Связаться с Софьей</h2><button class="close" type="button" data-close="contact" aria-label="Закрыть">×</button></div>
+<p class="muted">Передайте предложение через Элайзу или напишите Софье напрямую: <a href="https://t.me/opium_me" target="_blank" rel="noopener noreferrer">Telegram</a> · <a href="mailto:soniyvolc@gmail.com">почта</a>.</p>
+<form id="lead-form">
+<label>О чём хотите поговорить? <textarea name="task" minlength="5" maxlength="1200" rows="3" required placeholder="Предложение о работе, проект или просто вопрос"></textarea></label>
+<div class="two"><label>Желаемый срок <input name="deadline" maxlength="100" placeholder="Необязательно"></label><label>Бюджет <input name="budget" maxlength="100" placeholder="Необязательно"></label></div>
+<label>Куда Софье ответить? <input name="contact" minlength="3" maxlength="160" required placeholder="Telegram или почта"></label>
+<input name="website" type="text" hidden tabindex="-1" autocomplete="off">
+<p class="muted">Не указывайте пароли и платёжные данные. Это сообщение, а не подтверждение заказа.</p>
+<button class="primary" type="submit">Проверить сообщение</button></form>
+<section id="review" hidden><div id="review-fields"></div><label class="consent"><input type="checkbox" id="consent"> Согласен передать Софье указанные данные, чтобы она могла ответить</label>
+<div class="actions"><button id="edit" type="button" class="quiet">Исправить</button><button id="confirm" type="button" class="primary" disabled>Отправить Софье</button><a id="email-fallback" hidden>Отправить через почту</a></div></section>
+<p id="lead-status" role="status"></p></div></dialog>
+<dialog id="voice"><div class="dialog-body"><div class="dialog-head"><h2>Голосовой ввод</h2><button class="close" type="button" data-close="voice" aria-label="Закрыть">×</button></div><p>Браузер может обработать аудио своим сервисом распознавания. Элайза не хранит аудио. Распознанный текст можно поправить перед отправкой.</p><button class="primary" id="mic-start" type="button">Включить микрофон</button></div></dialog>
+<dialog id="feedback"><div class="dialog-body"><div class="dialog-head"><h2>Поделиться вопросом для улучшения Элайзы</h2><button class="close" type="button" data-close="feedback" aria-label="Закрыть">×</button></div>
+<p class="muted">Софья сможет просмотреть только вопрос ниже и тему, которую распознала Элайза. Весь диалог, ваш голос и контакты не передаются. Перед отправкой уберите имена, контакты и любые личные данные.</p>
+<form id="feedback-form">
+<label>Вопрос <textarea id="feedback-question" rows="4" minlength="5" maxlength="500" required></textarea></label>
+<label class="consent"><input type="checkbox" id="feedback-agree" required> Разрешаю сохранить этот вопрос для разбора качества ответов</label>
+<button class="primary" id="feedback-send" type="submit" disabled>Отправить на разбор</button>
+<p id="feedback-status" role="status"></p></form></div></dialog>
+</body></html>
