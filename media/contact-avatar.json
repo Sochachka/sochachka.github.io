@@ -1,10 +1,1 @@
-{
-  "model": "media/sofia-swim-contact.glb.gz",
-  "poster": "media/sofia-swim-contact.webp",
-  "closePoster": "media/sofia-attentive.webp",
-  "codec": "gzip",
-  "head": "Head",
-  "idle": "Idle",
-  "blink": "Blink",
-  "smile": "Smile"
-}
+{"model":"media/sofia-swim-contact.glb.gz","poster":"media/eliza-waist.webp","closePoster":"media/sofia-attentive.webp","codec":"gzip","head":"Head","idle":"Idle","blink":"Blink","smile":"Smile"}
