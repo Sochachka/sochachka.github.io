@@ -137,3 +137,13 @@ html[data-theme=light] .interest-inner h2 .editorial-accent{color:#225e87}
 @media(min-width:950px){.interest-inner{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);column-gap:clamp(1.4rem,4vw,4rem);row-gap:.36rem;grid-template-areas:"eyebrow copy" "headline copy" "headline topics";align-items:start}.interest-inner>.eyebrow{grid-area:eyebrow;margin:.1rem 0 0}.interest-inner>h2{grid-area:headline;align-self:start;margin:0;font-size:clamp(1.85rem,2.7vw,2.9rem);line-height:1.16;max-width:22ch}.interest-inner>p:not(.eyebrow){grid-area:copy;max-width:76ch;line-height:1.7}.interest-inner>.interest-tags{grid-area:topics;margin:.8rem 0 0}}
 @media(max-width:850px){.profile-hero h1.b2b-title .hero-accent{font-size:1.09em;letter-spacing:-.026em}}
 @media(prefers-reduced-motion:reduce){.interest-inner>.eyebrow::before{animation:none}}
+
+/* A single diagonal typographic cut, with a solid-color fallback. */
+.profile-hero h1.b2b-title .sliced-type{display:inline-block;white-space:nowrap;line-height:1.04;padding-inline-end:.06em;font-size:1.07em}
+@supports ((background-clip:text) or (-webkit-background-clip:text)){
+.profile-hero h1.b2b-title .sliced-type{background-image:linear-gradient(117deg,#f8d7ed 0%,#f8d7ed 64%,transparent 64%,transparent 64.55%,#c8d9ff 64.55%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+html[data-theme=light] .profile-hero h1.b2b-title .sliced-type{background-image:linear-gradient(117deg,#164869 0%,#164869 64%,transparent 64%,transparent 64.55%,#2a6a93 64.55%);-webkit-text-fill-color:transparent}
+}
+@media (min-width:761px) and (max-width:950px){.profile-hero h1.b2b-title{font-size:clamp(2.7rem,5vw,4.5rem)}}
+@media(max-width:760px){.profile-hero h1.b2b-title{font-size:clamp(2.1rem,8.5vw,4.3rem)}}
+@media(forced-colors:active){.profile-hero h1.b2b-title .sliced-type{background:none;-webkit-text-fill-color:CanvasText;color:CanvasText!important}}
