@@ -1,0 +1,12 @@
+# Источники изображений
+
+Все фотографии — иллюстрации для вымышленного учебного интерфейса. Люди на фотографиях не являются сотрудниками, наставниками или учащимися MEDFORMA LAB; одобрение проекта ими не заявляется. Источники предоставляют бесплатные фото на условиях [Pexels License](https://www.pexels.com/license/). Лицензия разрешает коммерческое использование и изменение; запрещено продавать неизменённые копии как отдельный продукт или подразумевать одобрение людьми/брендами. В архив включены только оптимизированные ресурсы сайта, не оригиналы. Фотографии уменьшены, перекодированы в WebP и визуально кадрируются через CSS.
+
+| Файл | Автор | Источник |
+|---|---|---|
+| clinical.webp | RDNE Stock project | [Medical Practitioners having a Discussion](https://www.pexels.com/photo/medical-practitioners-having-a-discussion-6129589/) |
+| training.webp | Duy Tân Đại học | [Medical Students Learning with Training Mannequin](https://www.pexels.com/photo/medical-students-learning-with-training-mannequin-30902100/) |
+| lab.webp | Pavel Danilyuk | [Medical Professional looking through a Medical Microscope](https://www.pexels.com/photo/medical-professional-looking-through-a-medical-microscope-8442094/) |
+| pharmacy.webp | cottonbro studio | [Women Looking at the Medicine Bottles at the Shelves](https://www.pexels.com/photo/women-looking-at-the-medicine-bottles-at-the-shelves-8657370/) |
+| nursing.webp | Sahil Singh | [Nursing Student Practicing with Medical Mannequin](https://www.pexels.com/photo/nursing-student-practicing-with-medical-mannequin-35645518/) |
+| management.webp | Nadezhda Moryak | [Medical Professionals in a Clinic](https://www.pexels.com/photo/medical-professionals-in-a-clinic-7800532/) |

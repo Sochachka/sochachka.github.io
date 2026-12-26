@@ -1,0 +1,25 @@
+# Фотографии и шрифты
+ATLAS — вымышленная демонстрационная витрина. Фотографии иллюстрируют категории и не являются подтверждением наличия, производителя или характеристик товаров. Авторы/изображённые бренды не связаны с ATLAS и не одобряли проект. В рабочем магазине заменить фотографии на проверенные собственные материалы. Фото не продаются как отдельный продукт.
+
+Все фотографии ниже: [Pexels License](https://www.pexels.com/license/) — допускается личное и коммерческое использование, в т.ч. на сайтах; запрещено подразумевать одобрение автора или бренда и перепродавать неизменённые изображения как самостоятельный сток. [Условия использования](https://www.pexels.com/terms-of-service/). Файлы локально оптимизированы в WebP.
+
+| Файл | Автор | Оригинал |
+|---|---|---|
+| linen-shirt.webp | Jonathan Borba | [Pexels 28576622](https://www.pexels.com/photo/minimalist-white-shirt-hanging-on-hanger-28576622/) |
+| silk-dress.webp | Martin de Arriba | [Pexels 6833688](https://www.pexels.com/photo/pink-sleeveless-dress-on-mannequin-6833688/) |
+| tote-bag.webp | MiM Fathi | [Pexels 10919291](https://www.pexels.com/photo/brown-leather-handbag-on-white-table-10919291/) |
+| silk-scarf.webp | Tijana Drndarski | [Pexels 5475167](https://www.pexels.com/photo/folded-scarf-on-a-round-table-near-white-wall-5475167/) |
+| serum.webp | Alesia Kozik | [Pexels 7796985](https://www.pexels.com/photo/brown-bottle-with-dropper-7796985/) |
+| cream.webp | Tara Winstead | [Pexels 6690239](https://www.pexels.com/photo/cream-in-a-glass-jar-6690239/) |
+| lipstick.webp | solod_sha Content creator | [Pexels 7664366](https://www.pexels.com/photo/close-up-shot-of-a-nude-lipstick-7664366/) |
+| perfume.webp | kaboompics | [Pexels 8361523](https://www.pexels.com/photo/perfume-bottle-on-the-sand-8361523/) |
+| pink-bouquet.webp | Olha Mychka | [Pexels 13475845](https://www.pexels.com/photo/beautiful-pink-roses-bouquet-13475845/) |
+| tulips.webp | umut izgi | [Pexels 24738255](https://www.pexels.com/photo/pink-tulips-bouquet-24738255/) |
+| white-bouquet.webp | Aleksandra Larry | [Pexels 18295789](https://www.pexels.com/photo/bouquet-of-small-white-flowers-in-a-glass-vase-18295789/) |
+| dried-bouquet.webp | cottonbro studio | [Pexels 6963598](https://www.pexels.com/photo/dried-flowers-in-a-vase-near-a-white-wall-6963598/) |
+| hero.webp | MART PRODUCTION | [Pexels 8450337](https://www.pexels.com/photo/fashion-luxury-leaves-flower-8450337/) |
+| category-fashion.webp | Darina Belonogova | [Pexels 8788679](https://www.pexels.com/photo/rack-with-hanging-clothes-8788679/) |
+| category-beauty.webp | Tara Winstead | [Pexels 6690857](https://www.pexels.com/photo/face-cream-in-a-glass-jar-6690857/) |
+| category-flowers.webp | Qwirki & Co. | [Pexels 15583008](https://www.pexels.com/photo/flower-bouquet-in-vase-15583008/) |
+
+Шрифты: [Cormorant Garamond](https://fonts.google.com/specimen/Cormorant+Garamond), [Manrope](https://fonts.google.com/specimen/Manrope), SIL Open Font License 1.1. Лицензии приложены в dist/fonts/. WOFF-файлы содержат кириллицу, латиницу, узбекские апострофы; используются локально.

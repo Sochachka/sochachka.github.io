@@ -1,0 +1,23 @@
+/* Orders is a foreground extension; existing sky, avatar and project styles remain unchanged. */
+#orders-view .orders-hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.8fr);align-items:center;gap:clamp(2rem,7vw,6rem);padding-block:clamp(3rem,7vw,5.6rem)}
+#orders-view h1{font-size:clamp(3.5rem,8vw,7.15rem);line-height:.96;font-weight:625;letter-spacing:-.075em;margin:.4rem 0 1.6rem}
+.orders-lead{font-size:clamp(1.45rem,3vw,2.25rem);line-height:1.2;font-weight:520;margin:0 0 .9rem;letter-spacing:-.035em;color:#fff4fb}
+.orders-hero .intro{max-width:49ch;font-size:1.06rem;line-height:1.6;color:#e3d8e8}
+.orders-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.1rem;align-items:center}
+.orders-actions .hero-link,.orders-actions .action{min-height:48px;padding:.7rem 1rem;border-radius:.72rem}
+.orders-actions .secondary{background:#241c31c9;border-color:#e4c5f04a}
+.orders-quote{padding:clamp(1.3rem,3vw,2.2rem);background:linear-gradient(145deg,#2c223cdb,#201724d9);border:1px solid #eec7ef46;border-radius:1.15rem;box-shadow:0 18px 50px #100b2180}
+.orders-quote strong{font-size:clamp(2.4rem,4.6vw,4rem);font-weight:620;letter-spacing:-.075em;line-height:1.12;display:block;margin:.8rem 0 .35rem}
+.orders-quote p{color:#e3d7e8;margin:0}.orders-quote hr{border:0;border-top:1px solid #e9c2f13d;margin:1.2rem 0}
+.orders-quote ul{list-style:none;padding:0;display:grid;gap:.65rem;margin:0 0 1.2rem}.orders-quote li{display:flex;gap:.7rem;color:#f3e8f4;line-height:1.45}.orders-quote li:before{content:'✓';color:var(--pink);font-weight:750}
+.orders-small{font-size:.87rem;line-height:1.55;color:#d4c7dd!important}
+.orders-cases,.orders-services,.orders-contact{border-top:1px solid #e6bef53d;padding-block:clamp(2rem,5vw,4rem)}
+.orders-cases .showcase-grid{margin-top:1.7rem}.orders-cases .orders-small{margin-top:1.15rem}
+.orders-cases .showcase-visual{aspect-ratio:1348/926}.orders-cases .showcase-visual img{object-fit:contain}
+.orders-service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem 1.7rem;margin-top:1.8rem}
+.orders-service-grid article{border-top:1px solid #f4cbec70;padding:1.2rem 0 .2rem;min-width:0}.orders-service-grid span{font-size:.8rem;letter-spacing:.13em;color:var(--pink);font-weight:750}.orders-service-grid h3{font-size:1.3rem;letter-spacing:-.035em;line-height:1.2;margin:.5rem 0}.orders-service-grid p{color:#ded0e3;line-height:1.55;margin:.4rem 0 0}
+.orders-contact{display:flex;justify-content:space-between;align-items:center;gap:2rem;padding-bottom:4rem}.orders-contact p:not(.eyebrow){max-width:55ch;color:#e3d7e8}
+@media(min-width:741px) and (max-width:1060px){.navigation{gap:.65rem}.nav-tabs a{padding:.42rem .6rem;font-size:.84rem}}
+@media(max-width:740px){.nav-tabs{grid-template-columns:repeat(5,minmax(0,1fr));gap:.15rem}.nav-tabs a{padding-inline:.2rem;font-size:.83rem}.nav-tabs #nav-avatar{gap:.15rem}.nav-tabs .nav-soon{display:none}.orders-hero .orders-desktop-break{display:none}#orders-view .orders-hero{grid-template-columns:1fr;gap:1.5rem;padding-block:2.5rem}.orders-quote strong{font-size:3rem}.orders-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.orders-contact{flex-direction:column;align-items:flex-start;gap:.25rem}}
+@media(max-width:540px){.nav-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.orders-service-grid{grid-template-columns:1fr;gap:.85rem}.orders-actions a{width:100%;text-align:center}.orders-caption{display:none}}
+@media(prefers-reduced-motion:reduce){.orders-visual img{transition:none}}
