@@ -17,3 +17,28 @@ html[data-theme=light] .sky{background:linear-gradient(180deg,#66b8f5 0%,#a7d9fc
 
 /* Daylight catalog accents and readable project covers. */
 html[data-theme=light] .direction-jumps a{background:#e8f4ff;border-color:#accfe8;color:#163f58}html[data-theme=light] .direction-jumps a:hover,html[data-theme=light] .direction-jumps a:focus-visible{background:#176397;color:white;border-color:#176397}#portfolio-view .project-group .cover .type{top:auto!important;left:auto!important;bottom:.4rem;right:.4rem}html[data-theme=light] #portfolio-view .project-group .cover .type{background:#edf7ff;color:#18364e;border-color:#99bed4}@media(min-width:950px){#portfolio-view .project-group .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem}}
+
+/* Day sky: white morning -> clear baby blue, independent from the night gradient. */
+html[data-theme=light] body{background:#e2f3ff!important;color:#16344d!important;isolation:isolate}
+html[data-theme=light] body .sky{position:fixed!important;inset:0!important;z-index:-2!important;background:radial-gradient(ellipse at 18% 0%,#fff 0%,transparent 55%),linear-gradient(155deg,#fff 0%,#e7f6ff 31%,#c2e6ff 66%,#8ccaf6 100%)!important}
+html[data-theme=light] body .sky::before,html[data-theme=light] body .sky::after{display:none!important}
+html[data-theme=light] #clouds{z-index:-1;opacity:.97}
+html[data-theme=light] .showcase-visual,html[data-theme=light] .orders-visual,html[data-theme=light] .showcase-visual img,html[data-theme=light] .orders-visual img{background:#f8fcff!important;border-color:#aecfe6!important;box-shadow:0 12px 30px #4f83ae17!important}
+html[data-theme=light] .server-cases :is(h2,h3,.showcase-title,.showcase-copy h3),html[data-theme=light] .orders-cases :is(h2,h3),html[data-theme=light] .portfolio-hero h1{color:#14354f!important}
+html[data-theme=light] .server-cases :is(p,.showcase-caption),html[data-theme=light] .orders-cases :is(p,.showcase-caption){color:#2e516a!important}
+html[data-theme=light] .showcase-copy .eyebrow,html[data-theme=light] .server-cases .eyebrow{color:#216694!important}
+html[data-theme=light] .nav-soon{background:#e1f1fc!important;color:#236288!important}
+html[data-theme=light] .eliza-view iframe{color-scheme:light;background:transparent;border-radius:20px}
+html[data-theme=light] .contact-avatar-stage,html[data-theme=light] .contact-avatar-visual{background:transparent!important}
+
+html[data-theme=light] #portfolio-view .project-group :is(.cover,.cover.alt,.cover.has-image,.cover:has(img)){background:#e8f4fd!important;color:#16344d!important;border-color:#accfe4!important}
+html[data-theme=light] #portfolio-view .project-group .cover :is(img,video){background:#e8f4fd!important}
+html[data-theme=light] #portfolio-view .project-group .cover .type{background:#f4faff!important;color:#215b80!important;border-color:#9ac8e2!important}
+html[data-theme=light] .academy-toc ol,html[data-theme=light] .academy-toc li::marker{color:#24668e!important}
+html[data-theme=light] .contact-avatar:not(.contact-avatar-close){padding:clamp(.65rem,1.6vw,1.2rem);background:linear-gradient(160deg,#ffffff95,#edf8ffd9);border:1px solid #b0d1e6;border-radius:26px;box-shadow:0 12px 40px #4e88b51b}
+html[data-theme=light] .contact-avatar:not(.contact-avatar-close) .contact-avatar-stage{background:radial-gradient(ellipse at 50% 40%,#fff 0%,#dceeff 65%,#eef8ff 100%)!important;border:1px solid #d3e6f4;border-radius:20px;overflow:hidden}
+html[data-theme=light] .contact-avatar:not(.contact-avatar-close) .contact-avatar-stage .contact-avatar-poster{mask-image:none;object-fit:cover;object-position:center top}
+html[data-theme=light] .contact-avatar:not(.contact-avatar-close) .contact-avatar-stage canvas{mask-image:none}
+html[data-theme=light] .contact-avatar-meta{gap:.65rem;align-items:center}
+html[data-theme=light] .contact-avatar-badge{background:#236d9c!important;color:white!important;border-color:#236d9c!important}
+html[data-theme=light] .contact-avatar-motion{background:#fff!important;color:#17537c!important}

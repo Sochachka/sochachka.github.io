@@ -1,1 +1,23 @@
 html[data-theme=light]{color-scheme:light;--text:#18364e;--muted:#45627a;--line:#8eb1ce8a;--pink:#236d9c;--dark:#edf7ff}html[data-theme=light] body{background:linear-gradient(155deg,#b6dcf8,#ecf8ff);color:var(--text)}html[data-theme=light] body:before{display:none}html[data-theme=light] .brand,html[data-theme=light] .eyebrow,html[data-theme=light] a{color:#215e87}html[data-theme=light] .hero,html[data-theme=light] .hero-copy{background:transparent}html[data-theme=light] .visual{background:radial-gradient(ellipse at 52% 32%,#fff5fb88,transparent 58%)}html[data-theme=light] .hero-copy p{color:#315570}html[data-theme=light] .card,html[data-theme=light] dialog{background:#fffffff0;color:#18364e;box-shadow:0 12px 60px #306f9d24}html[data-theme=light] .bubble{background:#e5f3fc;color:#163f58}html[data-theme=light] .bubble.user{background:#cfebfd;color:#163f58}html[data-theme=light] button,html[data-theme=light] input,html[data-theme=light] textarea{background:#f7fcff;color:#18364e;border-color:#acc8dc}html[data-theme=light] .primary,html[data-theme=light] .primary:hover:not(:disabled){background:#226b9b;color:#fff;border-color:#226b9b}html[data-theme=light] input::placeholder,html[data-theme=light] textarea::placeholder{color:#60798c}html[data-theme=light] .beta-note,html[data-theme=light] .tagline,html[data-theme=light] .badge{background:#f3faff;color:#34546c}
+
+/* Keep the white sky visible through the iframe; use a refined ice-blue portrait panel. */
+html[data-theme=light]{--text:#16344a;--muted:#49677e;--line:#b5cfe3;--pink:#236d9c;--dark:#edf7ff}
+html[data-theme=light] body{background:transparent!important;color:var(--text);min-height:100vh}
+html[data-theme=light] .layout .hero{border:1px solid #b5d3e6;background:linear-gradient(160deg,#ffffffda 0%,#e9f5ffef 100%);border-radius:26px;box-shadow:0 18px 45px #4b83a719;overflow:hidden}
+html[data-theme=light] .layout .visual{background:radial-gradient(ellipse at 50% 35%,#fff 0%,#e3f3ff 48%,transparent 75%);mask-image:none;overflow:hidden;border-radius:20px;top:3%;max-width:405px}
+html[data-theme=light] .layout .visual img,html[data-theme=light] .layout .visual canvas{filter:none;mask-image:none}
+html[data-theme=light] .layout .hero-copy{background:linear-gradient(0deg,#f7fcff 0%,#f7fcfff2 58%,#f7fcff00 100%);color:#16344a;padding-top:26px}
+html[data-theme=light] .glow{background:#83bbeb70;filter:blur(24px)}
+html[data-theme=light] .layout .hero-copy h1,html[data-theme=light] .chat h2,html[data-theme=light] .beta-note strong{color:#16344a}
+html[data-theme=light] .layout .hero-copy p{color:#355872}
+html[data-theme=light] .card.chat{border:1px solid #a9cce2;background:#fcfefff5;box-shadow:0 18px 45px #4b83a71d}
+html[data-theme=light] .chat-top{border-bottom:1px solid #d5e7f2;padding-bottom:12px}
+html[data-theme=light] .messages{scrollbar-color:#b0d1e8 #f2faff}
+html[data-theme=light] .bubble{border-color:#c4e0f1;background:#eaf6ff;color:#183a53}
+html[data-theme=light] .bubble.user{background:#c9e8fd;border-color:#9fc8e7;color:#183a53}
+html[data-theme=light] .feedback-chip{color:#326383;background:#f7fcff}
+html[data-theme=light] .beta-note{border-color:#b7d5e8;border-radius:16px;background:#ffffffa8;padding:14px 18px;color:#36566d}
+html[data-theme=light] dialog::backdrop{background:#17355170}
+html[data-theme=light] .tagline span{background:#37a271}
+html[data-theme=light] :is(button,input,textarea,a):focus-visible{outline-color:#2475aa}
+@media(max-width:760px){html[data-theme=light] .layout[data-phase=intro] .hero{min-height:580px}html[data-theme=light] .layout[data-phase=chat] .hero{min-height:280px}html[data-theme=light] .layout[data-phase=chat] .visual{width:min(100%,260px)}}
