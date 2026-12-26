@@ -42,3 +42,5 @@ html[data-theme=light] .contact-avatar:not(.contact-avatar-close) .contact-avata
 html[data-theme=light] .contact-avatar-meta{gap:.65rem;align-items:center}
 html[data-theme=light] .contact-avatar-badge{background:#236d9c!important;color:white!important;border-color:#236d9c!important}
 html[data-theme=light] .contact-avatar-motion{background:#fff!important;color:#17537c!important}
+
+html[data-theme=light] .nav-tabs a[aria-current=page]{color:#fff!important}html[data-theme=light] .contact-avatar:not(.contact-avatar-close) .contact-avatar-stage :is(.contact-avatar-poster,canvas){mask-image:linear-gradient(#000 0 84%,#000b 93%,transparent 100%)}

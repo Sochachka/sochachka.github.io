@@ -21,3 +21,5 @@ html[data-theme=light] dialog::backdrop{background:#17355170}
 html[data-theme=light] .tagline span{background:#37a271}
 html[data-theme=light] :is(button,input,textarea,a):focus-visible{outline-color:#2475aa}
 @media(max-width:760px){html[data-theme=light] .layout[data-phase=intro] .hero{min-height:580px}html[data-theme=light] .layout[data-phase=chat] .hero{min-height:280px}html[data-theme=light] .layout[data-phase=chat] .visual{width:min(100%,260px)}}
+
+html[data-theme=light] .layout .visual :is(img,canvas){mask-image:linear-gradient(#000 0 83%,#000b 94%,transparent 100%)}
