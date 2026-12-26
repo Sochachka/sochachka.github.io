@@ -1,0 +1,1 @@
+(()=>{function apply(x){document.documentElement.dataset.theme=x==='light'?'light':'dark'}try{apply(localStorage.getItem('sd-theme'))}catch{apply('dark')}addEventListener('message',e=>{if(e.origin===location.origin&&e.source===parent&&e.data?.type==='portfolio:theme')apply(e.data.theme)});addEventListener('storage',e=>{if(e.key==='sd-theme')apply(e.newValue)})})();
